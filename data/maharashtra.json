@@ -223,25 +223,214 @@
     "first_seen": "2026-10-21",
     "last_seen": "2026-12-31"
   },
+  "2027-01-15": {
+    "reason": "Makar Sankranti (unconfirmed)",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
   "2027-01-26": {
     "reason": "Republic Day",
     "where": "Mumbai",
     "source": "https://isitadryday.in/city/mumbai-dry-days",
     "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
+  },
+  "2027-01-30": {
+    "reason": "Martyrs' Day",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "2027-02-19": {
+    "reason": "Chhatrapati Shivaji Maharaj Jayanti (unconfirmed)",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "2027-03-02": {
+    "reason": "Swami Dayanand Saraswati Jayanti (unconfirmed)",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "2027-03-06": {
+    "reason": "Maha Shivratri (unconfirmed)",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "2027-03-10": {
+    "reason": "Eid ul-Fitr (unconfirmed)",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "2027-03-22": {
+    "reason": "Holi (unconfirmed)",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "2027-03-26": {
+    "reason": "Good Friday (unconfirmed)",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "2027-04-14": {
+    "reason": "Ambedkar Jayanti (unconfirmed)",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "2027-04-15": {
+    "reason": "Ram Navami (unconfirmed)",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "2027-04-19": {
+    "reason": "Mahavir Jayanti (unconfirmed)",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "2027-05-01": {
+    "reason": "Maharashtra Day",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "2027-05-17": {
+    "reason": "Bakrid, Eid-al-Adha (unconfirmed)",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "2027-05-20": {
+    "reason": "Buddha Purnima (unconfirmed)",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "2027-06-16": {
+    "reason": "Muharram (unconfirmed)",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "2027-07-14": {
+    "reason": "Ashadhi Ekadashi",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "2027-07-18": {
+    "reason": "Guru Purnima (unconfirmed)",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
   },
   "2027-08-15": {
-    "reason": "Independence Day",
+    "reason": "Independence Day, Eid-e-Milad",
     "where": "Mumbai",
     "source": "https://isitadryday.in/city/mumbai-dry-days",
     "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
+  },
+  "2027-08-25": {
+    "reason": "Janmashtami (unconfirmed)",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "2027-09-04": {
+    "reason": "Ganesh Chaturthi (unconfirmed)",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "2027-09-14": {
+    "reason": "Anant Chaturdashi",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
   },
   "2027-10-02": {
     "reason": "Gandhi Jayanti",
     "where": "Mumbai",
     "source": "https://isitadryday.in/city/mumbai-dry-days",
     "first_seen": "2027-01-01",
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
+  },
+  "2027-10-09": {
+    "reason": "Dussehra (unconfirmed)",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "2027-10-15": {
+    "reason": "Maharshi Valmiki Jayanti (unconfirmed)",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "2027-10-29": {
+    "reason": "Diwali (unconfirmed)",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "2027-11-10": {
+    "reason": "Kartiki Ekadashi",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "2027-11-14": {
+    "reason": "Guru Nanak Jayanti (unconfirmed)",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "2027-11-24": {
+    "reason": "Guru Tegh Bahadur Shaheedi Diwas (unconfirmed)",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
+  },
+  "2027-12-25": {
+    "reason": "Christmas (unconfirmed)",
+    "where": "Mumbai",
+    "source": "https://isitadryday.in/city/mumbai-dry-days",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02"
   }
 }
